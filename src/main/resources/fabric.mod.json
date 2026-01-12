@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "magiccompass",
+	"version": "${version}",
+	"name": "Cheat Compass",
+	"description": "A magical compass that grants creative powers in survival mode",
+	"authors": [
+		"Your Name"
+	],
+	"contact": {
+		"homepage": "https://github.com/yourusername/cheat-compass",
+		"sources": "https://github.com/yourusername/cheat-compass"
+	},
+	"license": "MIT",
+	"icon": "assets/myfabricmod/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"com.example.myfabricmod.MagicCompassMod"
+		]
+	},
+	"depends": {
+		"fabricloader": ">=0.18.1",
+		"fabric-api": "*",
+		"minecraft": "~1.21.11",
+		"java": ">=21"
+	},
+	"suggests": {
+		"another-mod": "*"
+	}
+}
